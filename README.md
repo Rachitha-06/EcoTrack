@@ -7,7 +7,7 @@ EcoTrack is a single-page web application that helps college students track sust
 Built as a practical Environmental Studies college project. Open `index.html` in any modern browser and it works immediately.
 
 ---
-## 🚀 Live Demo
+## Live Demo
 
 **Live Website:** https://ecotrack-brown-iota.vercel.app
 
